@@ -4721,477 +4721,138 @@ button,input,textarea{
 
 
     .schedule-shell{
-
-
-
-    grid-template-columns:1fr}
-
-
+    grid-template-columns:1fr
+    }
 
     .schedule-profile,.calendar-area,.time-area{
-
-
-
     border-right:0;
-
-
-
     border-bottom:1px solid #ffffff12;
-
-
-
-    padding:20px}
-
-
+    padding:20px
+    }
 
     .schedule-profile{
-
-
-
     display:grid;
-
-
-
     grid-template-columns:45px 1fr;
-
-
-
     column-gap:12px;
-
-
-
-    align-items:center}
-
-
+    align-items:center
+    }
 
     .schedule-avatar{
-
-
-
     grid-row:span 2;
-
-
-
-    margin:0}
-
-
+    margin:0
+    }
 
     .schedule-profile h3{
-
-
-
-    margin:0}
-
-
+    margin:0
+    }
 
     .schedule-profile>p{
-
-
-
     grid-column:1/-1;
-
-
-
-    margin-top:10px}
-
-
-
+    margin-top:10px
+    }
+    
     .schedule-profile .timezone{
-
-
-
-    margin-top:14px}
-
-
+    margin-top:14px
+    }
 
     .calendar-grid{
-
-
-
-    gap:3px}
-
-
-
+    gap:3px
+    }
     .calendar-grid .day{
-
-
-
-    font-size:11px}
-
-
+    font-size:11px
+    }
 
     .time-slots{
-
-
-
-    grid-template-columns:repeat(2,1fr)}
-
-
-
+    grid-template-columns:repeat(2,1fr)
+    }
+    
     .contact-section{
-
-
-
     padding-top:65px;
-
-
-
-    padding-bottom:65px}
-
-
-
+    padding-bottom:65px
+    }
     .contact-grid{
-
-
-
     grid-template-columns:1fr;
-
-
-
-    gap:32px}
-
-
-
+    gap:32px
+    }
     .contact-form{
-
-
-
-    padding:20px}
-
-
-
+    padding:20px
+    }
     .form-row{
-
-
-
     grid-template-columns:1fr;
-
-
-
     gap:0}
-
-
-
     .site-footer nav{
-
-
-
-    gap:17px}
-
-
-
+    gap:17px
+    }
     .site-footer{
-
-
-
-    padding-top:34px}
-
-
-
+    padding-top:34px
+    }
     .ambient{
-
-
-
     width:230px;
-
-
-
     height:230px;
-
-
-
-    filter:blur(75px)}
-
-
-
+    filter:blur(75px)
     }
-
-
-
+    }
 @media(prefers-reduced-motion:reduce){
-
-
-
     *,*::before,*::after{
-
-
-
     scroll-behavior:auto!important;
-
-
-
     animation-duration:.01ms!important;
-
-
-
     animation-iteration-count:1!important;
-
-
-
     transition-duration:.01ms!important}
-
-
-
     .reveal{
-
-
-
     opacity:1;
-
-
-
     transform:none}
-
-
-
     }
-
-
-
-
-
-
-
-
-
-
-
 /* Actual technology logos from Devicon */
-
-
-
 .skill-logo i {
-
-
-
     display: block;
-
-
-
     font-size: 36px;
-
-
-
     line-height: 1;
-
-
-
     font-style: normal;
-
-
-
 }
-
-
-
-
-
-
-
 .logo-html,
-
-
-
 .logo-css,
-
-
-
 .logo-tailwind,
-
-
-
 .logo-js,
-
-
-
 .logo-git,
-
-
-
 .logo-github,
-
-
-
 .logo-react,
-
-
-
 .logo-node {
-
-
-
     background: transparent;
-
-
-
 }
-
-
-
-
-
-
-
 .logo-github i {
-
-
-
     color: #f5f6fb;
-
-
-
 }
-
-
-
-
-
-
 
 /* Clear active navigation state */
-
-
-
 .nav-links a.active {
-
-
-
     color: var(--cyan);
-
-
-
     position: relative;
-
-
-
 }
-
-
-
-
-
-
-
 .nav-links a.active::after {
-
-
-
     content: "";
-
-
-
     position: absolute;
-
-
-
     left: 0;
-
-
-
     right: 0;
-
-
-
     bottom: -8px;
-
-
-
     height: 2px;
-
-
-
     border-radius: 2px;
-
-
-
     background: var(--grad);
-
-
-
 }
-
-
-
-
-
-
-
 @media (max-width: 680px) {
-
-
-
     .nav-links a.active::after {
-
-
-
         left: 10px;
-
-
-
         right: auto;
-
-
-
         bottom: 5px;
-
-
-
         width: 28px;
-
-
-
     }
 
-
-
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .profile-img {
-
-
-
     width: 100%;
-
-
-
     height: 100%;
-
-
-
     object-fit: cover;
-
-
-
     border-radius: 50%;
-
-
-
     display: block;
-
-
-
 }
 
 
@@ -5199,95 +4860,18 @@ button,input,textarea{
 /* Profile photo: keep the original circular portrait design */
 
 .portrait-placeholder {
-
     overflow: hidden;
-
     padding: 0;
 
 }
 
 .profile-img {
-
     width: 100%;
-
     height: 100%;
-
     object-fit: cover;
-
     object-position: center;
-
     border-radius: 50%;
-
     display: block;
-
-}
-
-
-
-
-
-
-/* ===== Custom Animated Cursor ===== */
-
-.cursor-dot,
-.cursor-ring {
-    position: fixed;
-    top: 0;
-    left: 0;
-    pointer-events: none;
-    border-radius: 50%;
-    z-index: 99999;
-    transform: translate(-50%, -50%);
-}
-
-/* Small Dot */
-
-.cursor-dot {
-    width: 8px;
-    height: 8px;
-    background: #00e5ff;
-}
-
-/* Large Ring */
-
-.cursor-ring {
-    width: 36px;
-    height: 36px;
-    border: 2px solid #00e5ff;
-    z-index: 99998;
-    transition:
-        width 0.25s ease,
-        height 0.25s ease,
-        background 0.25s ease;
-}
-
-/* Hover Effect */
-
-.cursor-ring.hover {
-    width: 55px;
-    height: 55px;
-    background: rgba(0, 229, 255, 0.12);
-}
-
-/* Keep the normal mouse cursor visible */
-
-body,
-a,
-button,
-input,
-textarea,
-select,
-label {
-    cursor: auto;
-}
-
-/* Disable custom cursor on touch devices */
-
-@media (hover: none), (pointer: coarse) {
-    .cursor-dot,
-    .cursor-ring {
-        display: none;
-    }
 }
 
 
@@ -5358,4 +4942,71 @@ label {
 
 .social-icons a:hover {
     transform: translateY(-3px);
+}
+
+
+
+
+
+/* ===== Custom Animated Cursor ===== */
+
+.cursor-dot,
+.cursor-ring {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 50%;
+    z-index: 99999;
+    transform: translate(-50%, -50%);
+}
+
+/* Small Dot */
+
+.cursor-dot {
+    width: 8px;
+    height: 8px;
+    background: #00e5ff;
+}
+
+/* Large Ring */
+
+.cursor-ring {
+    width: 36px;
+    height: 36px;
+    border: 2px solid #00e5ff;
+    z-index: 99998;
+    transition:
+        width 0.25s ease,
+        height 0.25s ease,
+        background 0.25s ease;
+}
+
+/* Hover Effect */
+
+.cursor-ring.hover {
+    width: 55px;
+    height: 55px;
+    background: rgba(0, 229, 255, 0.12);
+}
+
+/* Keep the normal mouse cursor visible */
+
+body,
+a,
+button,
+input,
+textarea,
+select,
+label {
+    cursor: auto;
+}
+
+/* Disable custom cursor on touch devices */
+
+@media (hover: none), (pointer: coarse) {
+    .cursor-dot,
+    .cursor-ring {
+        display: none;
+    }
 }

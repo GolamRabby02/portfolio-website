@@ -117,7 +117,7 @@ const selectedDateLabel = document.getElementById('selectedDate');
 const timeSlots = document.getElementById('timeSlots');
 const bookingNote = document.getElementById('bookingNote');
 const bookButton = document.getElementById('bookButton');
-let shownMonth = new Date(2026, 9, 1);
+let shownMonth = new Date(new Date().getFullYear(), new Date().getMonth(), 1);
 let selectedDate = null, selectedTime = null;
 const times = ['10:00 AM', '11:30 AM', '1:00 PM', '2:30 PM', '4:00 PM', '5:30 PM'];
 function renderCalendar() {
